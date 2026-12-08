@@ -1,0 +1,416 @@
+<!-- <!DOCTYPE html><html lang="en" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TFOLIO — Book Your Date</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'gold-accent': '#C9A45C',
+        'whatsapp-accent': '#25D366',
+        'dark-primary': '#E8C176',
+        'dark-on-primary': '#412D00',
+        'dark-primary-container': '#C9A45C',
+        'dark-on-primary-container': '#523A00',
+        'dark-secondary': '#D9C4A0',
+        'dark-on-secondary': '#3B2E15',
+        'dark-secondary-container': '#534529',
+        'dark-on-secondary-container': '#C7B28F',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#17120F',
+        'dark-on-background': '#ECE0DB',
+        'dark-surface': '#17120F',
+        'dark-surface-dim': '#17120F',
+        'dark-surface-bright': '#3E3834',
+        'dark-surface-container-lowest': '#120D0A',
+        'dark-surface-container-low': '#201A17',
+        'dark-surface-container': '#241E1B',
+        'dark-surface-container-high': '#2F2925',
+        'dark-surface-container-highest': '#3A3330',
+        'dark-on-surface': '#ECE0DB',
+        'dark-surface-variant': '#4E4639',
+        'dark-on-surface-variant': '#D1C5B4',
+        'dark-outline': '#9A8F80',
+        'dark-outline-variant': '#4E4639',
+        'dark-inverse-surface': '#ECE0DB',
+        'dark-inverse-on-surface': '#352F2C',
+        'dark-inverse-primary': '#775A19',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section-lg': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Libre Baskerville"', 'sans-serif'],
+        'headline': ['"Libre Baskerville"', 'sans-serif'],
+        'title': ['"Libre Baskerville"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-md': ['11px', { lineHeight: '16px', letterSpacing: '2px', fontWeight: '600' }],
+        'label-sm': ['10px', { lineHeight: '14px', letterSpacing: '1.8px', fontWeight: '500' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&amp;family=Proza+Libre:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .luxury-bg {
+      background-color: #17120F;
+      background-image:
+        radial-gradient(circle at 18% 12%, rgba(201, 164, 92, 0.16) 0%, rgba(201, 164, 92, 0.04) 32%, transparent 60%),
+        radial-gradient(circle at 85% 38%, rgba(154, 95, 48, 0.15) 0%, rgba(119, 90, 25, 0.05) 36%, transparent 65%),
+        radial-gradient(circle at 45% 88%, rgba(232, 193, 118, 0.11) 0%, transparent 55%),
+        linear-gradient(160deg, #1F1712 0%, #17120F 48%, #110C09 100%);
+      background-attachment: fixed;
+    }
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    select option {
+      background-color: #241E1B;
+      color: #ECE0DB;
+    }
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      opacity: 0;
+      position: absolute;
+      right: 0;
+      width: 32px;
+      height: 100%;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body class="luxury-bg text-dark-on-surface font-body antialiased selection:bg-dark-primary selection:text-dark-on-primary">
+  <div class="min-h-screen flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Top Navigation Bar -->
+    <header class="w-full border-b border-dark-outline-variant/40 bg-dark-surface/75 backdrop-blur-md sticky top-0 z-30">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-md md:py-gutter-lg flex flex-wrap items-center justify-between gap-gutter-md">
+        <!-- Left: Studio Logo Mark -->
+        <a href="#" aria-label="Home" class="inline-flex items-center text-gold-accent hover:text-dark-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+          <svg class="h-12 w-36 sm:h-14 sm:w-44" viewBox="0 0 220 68" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TFOLIO emblem">
+            <!-- Center Lotus -->
+            <path d="M110 14C106.5 22 106.5 31 110 38C113.5 31 113.5 22 110 14Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M110 38C102 33 98 25 99 18C104 22 108 29 110 38Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M110 38C118 33 122 25 121 18C116 22 112 29 110 38Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M110 39C98 37 90 31 88 25C95 26 103 31 110 39Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <path d="M110 39C122 37 130 31 132 25C125 26 117 31 110 39Z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/>
+            <!-- Left & Right Ornate Filigree Wings -->
+            <path d="M92 35C76 26 56 24 38 29C52 31 66 35 78 41" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M88 40C72 34 55 34 42 39C54 40 66 42 76 46" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M84 44C71 41 59 42 50 46" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+            <path d="M128 35C144 26 164 24 182 29C168 31 154 35 142 41" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+            <path d="M132 40C148 34 165 34 178 39C166 40 154 42 144 46" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"/>
+            <path d="M136 44C149 41 161 42 170 46" stroke="currentColor" stroke-width="1" stroke-linecap="round"/>
+            <!-- Subtle Gold Accent Dot -->
+            <circle cx="110" cy="43" r="1.5" fill="currentColor"/>
+          </svg>
+        </a>
+
+        <!-- Center/Right Links + Far Right Pill CTA -->
+        <nav aria-label="Primary navigation" class="flex items-center gap-gutter-md md:gap-gutter-xl">
+          <div class="flex items-center gap-gutter-md md:gap-gutter-xl">
+            <a href="https://www.instagram.com/dreamy_frames.official?dmpr=c2hzdmdoaW5uOTZw" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Reels</span>
+            </a>
+            <a href="#highlights" class="font-label text-label-md uppercase text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-md">Highlights</span>
+            </a>
+          </div>
+
+          <!-- Far right pill CTA button -->
+          <a href="#booking-form" data-component-id="button-primary-filled" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center rounded-full border border-dark-primary bg-transparent px-gutter-lg py-gutter-sm text-dark-primary transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase whitespace-nowrap">Book Your Date</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Booking Section -->
+    <main id="booking-form" class="flex-1 w-full max-w-4xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm md:pt-section-lg pb-section-lg">
+
+      <!-- Editorial Header -->
+      <section class="mb-section-sm md:mb-section-lg">
+        <p data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-primary mb-gutter-md">
+          Inquire &amp; Reserve
+        </p>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance mb-gutter-md">
+          Book Your Celebration
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant text-pretty max-w-prose">
+          We document a curated number of intimate and multi-day Indian weddings each season. Share your details and ceremony schedule below.
+        </p>
+      </section>
+
+      <!-- Booking Form -->
+      <form id="tfolio-booking-form" class="flex flex-col gap-section-sm" novalidate>
+
+        <!-- Contact & Location Fields (2-column desktop, stacked mobile) -->
+        <section aria-label="Contact and location details" class="grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-xl">
+          <!-- 1. FULL NAME -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs group">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">FULL NAME</span>
+            <input type="text" name="fullName" required placeholder="Your full name" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">
+          </label>
+
+          <!-- 2. EMAIL -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs group">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">EMAIL</span>
+            <input type="email" name="email" inputmode="email" required placeholder="you@example.com" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">
+          </label>
+
+          <!-- 3. PHONE -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs group">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">PHONE</span>
+            <input type="tel" name="phone" inputmode="tel" required placeholder="+91 98765 43210" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">
+          </label>
+
+          <!-- 4. DESIRED LOCATION -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs group">
+            <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">DESIRED LOCATION</span>
+            <input type="text" name="location" placeholder="City, venue, or destination" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">
+          </label>
+        </section>
+
+        <!-- CEREMONIES & DATES Subsection -->
+        <section aria-labelledby="ceremonies-heading" class="flex flex-col gap-gutter-lg pt-gutter-md border-t border-dark-outline-variant/40">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="ceremonies-heading" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-dark-primary">
+              CEREMONIES &amp; DATES
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant text-pretty max-w-prose">
+              Add each ceremony you are planning and the day it falls on. Leave a date blank if not settled yet.
+            </p>
+          </div>
+
+          <!-- Ceremony Rows Container -->
+          <div id="ceremony-rows" class="flex flex-col gap-gutter-xl">
+            <div class="ceremony-row grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg items-end">
+              <!-- Select a ceremony -->
+              <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs group">
+                <span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">CEREMONY</span>
+                <select name="ceremony[]" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">
+                  <option value disabled selected>Select a ceremony</option>
+                  <option value="Roka">Roka</option>
+                  <option value="Shagan">Shagan</option>
+                  <option value="Tilak Ceremony">Tilak Ceremony</option>
+                  <option value="Engagement Ceremony">Engagement Ceremony</option>
+                  <option value="Haldi">Haldi</option>
+                  <option value="Bride &amp; Groom Combined Haldi">Bride &amp; Groom Combined Haldi</option>
+                  <option value="Mehendi">Mehendi</option>
+                  <option value="Bride &amp; Groom Combined Mehendi">Bride &amp; Groom Combined Mehendi</option>
+                  <option value="Sangeet Night">Sangeet Night</option>
+                  <option value="Day Wedding">Day Wedding</option>
+                </select>
+              </label>
+
+              <!-- Date Picker Input -->
+              <div data-component-id="date-picker-default" data-component-type="date-picker" data-component-variant="default" class="relative flex flex-col gap-gutter-xs group">
+                <label for="ceremony-date-1" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">DATE</label>
+                <div class="relative flex items-center justify-between border-b border-dark-outline-variant group-focus-within:border-dark-primary transition-colors duration-state-change">
+                  <input type="text" id="ceremony-date-1" name="ceremonyDate[]" placeholder="19/11/2026" class="ceremony-date-text w-full bg-transparent border-0 px-0 py-gutter-sm font-mono text-mono-md tabular-nums text-dark-on-surface placeholder:text-dark-outline focus:ring-0">
+                  <input type="date" aria-label="Choose ceremony date" class="ceremony-date-native absolute right-0 top-0 bottom-0 w-10 opacity-0 cursor-pointer">
+                  <span class="p-gutter-xs text-dark-outline group-focus-within:text-dark-primary transition-colors duration-state-change pointer-events-none" aria-hidden="true">
+                    <span class="material-symbols-outlined text-body-lg">calendar_today</span>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Dashed Outline Button: + ADD A CEREMONY -->
+          <div class="pt-gutter-xs">
+            <button id="add-ceremony-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full md:w-auto inline-flex items-center justify-center gap-gutter-sm rounded-sm border border-dashed border-dark-outline bg-transparent px-gutter-xl py-gutter-md text-dark-on-surface transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md uppercase">ADD A CEREMONY</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Celebration Details Subsection -->
+        <section aria-labelledby="celebration-heading" class="flex flex-col gap-gutter-md pt-gutter-md border-t border-dark-outline-variant/40">
+          <h2 id="celebration-heading" data-design-text-token="label-lg" class="font-label text-label-lg uppercase text-dark-primary">
+            TELL US ABOUT YOUR CELEBRATION
+          </h2>
+
+          <label class="flex flex-col gap-gutter-xs group">
+            <span class="sr-only">Celebration details</span>
+            <textarea name="celebrationDetails" rows="4" placeholder="Share your vision, guest count, and anything else we should know..." class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface placeholder:text-dark-outline focus:border-dark-primary focus:ring-0 resize-y transition-colors duration-state-change"></textarea>
+          </label>
+        </section>
+
+        <!-- Primary Submit CTA -->
+        <div class="pt-gutter-md flex flex-col sm:flex-row sm:items-center gap-gutter-lg">
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center rounded-full border border-dark-primary bg-transparent px-gutter-xl py-gutter-md text-dark-primary transition-colors duration-state-change ease-state-change hover:bg-dark-primary hover:text-dark-on-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg uppercase whitespace-nowrap">BOOK YOUR DATE</span>
+          </button>
+
+          <p id="form-confirmation" role="status" class="hidden font-body text-body-md text-dark-primary">
+            Thank you. Your inquiry has been received—our studio will respond within 24 hours.
+          </p>
+        </div>
+      </form>
+    </main>
+
+    <!-- Subtle Editorial Footer -->
+    <footer id="contact" class="w-full border-t border-dark-outline-variant/40 bg-dark-surface-container-lowest/80 backdrop-blur-sm">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-dark-on-surface-variant">
+          abc@gmail.in
+        </span>
+      </div>
+    </footer>
+
+    <!-- Floating Quick-Action Buttons (Bottom Right) -->
+    <aside aria-label="Quick actions" class="px-gutter-lg pb-gutter-xl md:p-0 md:fixed md:bottom-gutter-lg md:right-gutter-lg z-40 flex flex-col items-end gap-gutter-sm">
+      <!-- WhatsApp Contact Us Pill -->
+      <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" data-component-id="button-floating-pill" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-dark-outline-variant bg-dark-surface-container/90 backdrop-blur-md px-gutter-lg py-gutter-sm text-dark-on-surface transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary">
+        <span class="material-symbols-outlined text-body-md text-whatsapp-accent" aria-hidden="true">chat</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md uppercase whitespace-nowrap">Contact Us</span>
+      </a>
+    </aside>
+
+  </div>
+
+  <script>
+    (function () {
+      const rowsContainer = document.getElementById('ceremony-rows');
+      const addBtn = document.getElementById('add-ceremony-btn');
+      const form = document.getElementById('tfolio-booking-form');
+      const confirmation = document.getElementById('form-confirmation');
+      let rowCounter = 1;
+
+      function bindDateSync(row) {
+        const textInput = row.querySelector('.ceremony-date-text');
+        const nativeInput = row.querySelector('.ceremony-date-native');
+        if (!textInput || !nativeInput) return;
+
+        nativeInput.addEventListener('change', function () {
+          if (!nativeInput.value) return;
+          const parts = nativeInput.value.split('-');
+          if (parts.length === 3) {
+            textInput.value = parts[2] + '/' + parts[1] + '/' + parts[0];
+          }
+        });
+      }
+
+      document.querySelectorAll('.ceremony-row').forEach(bindDateSync);
+
+      addBtn.addEventListener('click', function () {
+        rowCounter += 1;
+        const row = document.createElement('div');
+        row.className = 'ceremony-row grid grid-cols-1 md:grid-cols-2 gap-x-gutter-xl gap-y-gutter-lg items-end pt-gutter-md border-t border-dark-outline-variant/25';
+
+        const dateId = 'ceremony-date-' + rowCounter;
+        row.innerHTML =
+          '<label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs group">' +
+            '<span data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">CEREMONY</span>' +
+            '<select name="ceremony[]" class="w-full bg-transparent border-0 border-b border-dark-outline-variant px-0 py-gutter-sm font-body text-body-lg text-dark-on-surface focus:border-dark-primary focus:ring-0 transition-colors duration-state-change">' +
+              '<option value="" disabled selected>Select a ceremony</option>' +
+              '<option value="Roka">Roka</option>' +
+              '<option value="Shagan">Shagan</option>' +
+              '<option value="Tilak Ceremony">Tilak Ceremony</option>' +
+              '<option value="Engagement Ceremony">Engagement Ceremony</option>' +
+              '<option value="Haldi">Haldi</option>' +
+              '<option value="Bride & Groom Combined Haldi">Bride &amp; Groom Combined Haldi</option>' +
+              '<option value="Mehendi">Mehendi</option>' +
+              '<option value="Bride & Groom Combined Mehendi">Bride &amp; Groom Combined Mehendi</option>' +
+              '<option value="Sangeet Night">Sangeet Night</option>' +
+              '<option value="Day Wedding">Day Wedding</option>' +
+            '</select>' +
+          '</label>' +
+          '<div class="flex items-end gap-gutter-sm">' +
+            '<div data-component-id="date-picker-default" data-component-type="date-picker" data-component-variant="default" class="relative flex-1 flex flex-col gap-gutter-xs group">' +
+              '<label for="' + dateId + '" data-design-text-token="label-md" class="font-label text-label-md uppercase text-dark-on-surface-variant group-focus-within:text-dark-primary transition-colors duration-state-change">DATE</label>' +
+              '<div class="relative flex items-center justify-between border-b border-dark-outline-variant group-focus-within:border-dark-primary transition-colors duration-state-change">' +
+                '<input type="text" id="' + dateId + '" name="ceremonyDate[]" placeholder="19/11/2026" class="ceremony-date-text w-full bg-transparent border-0 px-0 py-gutter-sm font-mono text-mono-md tabular-nums text-dark-on-surface placeholder:text-dark-outline focus:ring-0" />' +
+                '<input type="date" aria-label="Choose ceremony date" class="ceremony-date-native absolute right-0 top-0 bottom-0 w-10 opacity-0 cursor-pointer" />' +
+                '<span class="p-gutter-xs text-dark-outline group-focus-within:text-dark-primary transition-colors duration-state-change pointer-events-none" aria-hidden="true">' +
+                  '<span class="material-symbols-outlined text-body-lg">calendar_today</span>' +
+                '</span>' +
+              '</div>' +
+            '</div>' +
+            '<button type="button" aria-label="Remove ceremony" class="remove-ceremony-btn inline-flex items-center justify-center w-10 h-10 rounded-full border border-dark-outline-variant text-dark-on-surface-variant transition-colors duration-state-change ease-state-change hover:border-dark-primary hover:text-dark-primary">' +
+              '<span class="material-symbols-outlined text-body-lg" aria-hidden="true">close</span>' +
+            '</button>' +
+          '</div>';
+
+        rowsContainer.appendChild(row);
+        bindDateSync(row);
+
+        const removeBtn = row.querySelector('.remove-ceremony-btn');
+        if (removeBtn) {
+          removeBtn.addEventListener('click', function () {
+            row.remove();
+          });
+        }
+      });
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        confirmation.classList.remove('hidden');
+      });
+    })();
+  </script>
+
+</body></html> -->
